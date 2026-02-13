@@ -1,5 +1,7 @@
 # Trip Status Service
 
+Durée : 1h
+
 ## Hypothèses métier
 - Les doublons sont identifiés par la combinaison `type + timestamp` (même type au même instant = doublon).
 - Le statut courant correspond au plus avancé dans le cycle : CREATED > PICKED_UP > IN_TRANSIT > DELIVERED.
